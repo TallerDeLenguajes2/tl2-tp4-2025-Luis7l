@@ -74,6 +74,10 @@ public class Cadeteria
     {
         return PedidosAsignados.Where(p => p.Cadete.id == idCadete).ToList();
     }
+    public bool ExistePedido(int idpedido)
+    {
+        return ObtenerTodosLosPedidos().Where(P => P.Numero == idpedido).Any();
+    }
     public Cadete? BuscarCadete(int idCadete)
     {
         return listadoCadetes.Where(c => c.id == idCadete).FirstOrDefault();
@@ -85,6 +89,30 @@ public class Cadeteria
     public InformeCadeteria ObtenerInforme()
     {
         return new InformeCadeteria(this).Generar();
+    }
+    public void AgregarListaPedidos(List<Pedidos> pedidos) {
+        foreach (var pedido in pedidos)
+        {
+            if (pedido.Cadete == null || pedido.Cadete.id == 0)
+            {
+                TomarPedido(pedido);
+                continue;
+            }
+
+            var cadete = listadoCadetes.Where(c => c.id == pedido.Cadete.id).FirstOrDefault();
+            if (cadete == null || cadete.id == 0)
+            {
+                TomarPedido(pedido);
+                continue;
+            }
+
+            // Para trabajar con la misma instancia
+            AsignarCadete(cadete, pedido);
+        }
+    }
+
+    public void AgregarListaCadetes(List<Cadete> cadetes) {
+        listadoCadetes = cadetes;
     }
 
     public override string ToString()

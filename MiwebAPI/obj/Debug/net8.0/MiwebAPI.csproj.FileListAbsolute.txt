@@ -32,3 +32,5 @@ C:\Users\luisl\OneDrive\Documentos\Facultad\Taller\tl2-tp4-2025-Luis7l\MiwebAPI\
 C:\Users\luisl\OneDrive\Documentos\Facultad\Taller\tl2-tp4-2025-Luis7l\MiwebAPI\obj\Debug\net8.0\ref\MiwebAPI.dll
 C:\Users\luisl\OneDrive\Documentos\Facultad\Taller\tl2-tp4-2025-Luis7l\MiwebAPI\bin\Debug\net8.0\Resources\cadeteria.json
 C:\Users\luisl\OneDrive\Documentos\Facultad\Taller\tl2-tp4-2025-Luis7l\MiwebAPI\bin\Debug\net8.0\Resources\cadetes.json
+C:\Users\luisl\OneDrive\Documentos\Facultad\Taller\tl2-tp4-2025-Luis7l\MiwebAPI\bin\Debug\net8.0\Resources\datosPedidos.json
+C:\Users\luisl\OneDrive\Documentos\Facultad\Taller\tl2-tp4-2025-Luis7l\MiwebAPI\obj\Debug\net8.0\MiwebAPI.sourcelink.json

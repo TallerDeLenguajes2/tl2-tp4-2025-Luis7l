@@ -1,0 +1,38 @@
+[
+  {
+    "numero": 0,
+    "observaciones": "string",
+    "estado": "PENDIENTE",
+    "datos_cliente": {
+      "dni": 0,
+      "nombre": "string",
+      "direccion": "string",
+      "telefono": "string",
+      "datos_referencia": "string"
+    },
+    "datos_cadete": {
+      "id": 8,
+      "nombre": "Laura Morales",
+      "direccion": "Calle Mar 505",
+      "telefono": "8901234"
+    }
+  },
+  {
+    "numero": 1,
+    "observaciones": "string",
+    "estado": "PENDIENTE",
+    "datos_cliente": {
+      "dni": 0,
+      "nombre": "string",
+      "direccion": "string",
+      "telefono": "string",
+      "datos_referencia": "string"
+    },
+    "datos_cadete": {
+      "id": 2,
+      "nombre": "Mar\u00EDa G\u00F3mez",
+      "direccion": "Avenida Siempre Viva 456",
+      "telefono": "2345678"
+    }
+  }
+]
